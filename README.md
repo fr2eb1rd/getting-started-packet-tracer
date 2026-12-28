@@ -1,2 +1,19 @@
-# getting-started-packet-tracer
-Labs and documentation from the Cisco NetAcad course Getting Started with Cisco Packet Tracer.
+# Small Business Network Lab
+
+A simple small business network built in Cisco Packet Tracer, with the office and a server on separate VLANs.
+
+## Devices
+- 1 router (2911), 1 switch (2960), 2 office PCs, 1 server
+
+## IP plan
+- Office VLAN 10: 192.168.10.0/24, gateway 192.168.10.1
+- Servers VLAN 20: 192.168.20.0/24, gateway 192.168.20.1
+
+## What it shows
+- VLANs and access ports on the switch
+- Trunk link to the router
+- Inter-VLAN routing with router subinterfaces
+- Ping tests between the office and the server
+
+## Files
+- small-business-ai-network.pkt
