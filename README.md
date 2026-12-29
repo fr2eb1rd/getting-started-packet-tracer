@@ -2,6 +2,9 @@
 
 A simple small business network built in Cisco Packet Tracer, with the office and a server on separate VLANs.
 
+## Topology
+![Network topology](topology.png)
+
 ## Devices
 - 1 router (2911), 1 switch (2960), 2 office PCs, 1 server
 
