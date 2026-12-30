@@ -19,4 +19,9 @@ A simple small business network built in Cisco Packet Tracer, with the office an
 - Ping tests between the office and the server
 
 ## Files
-- small-business-ai-network.pkt
+- `small-business-network.pkt`: the Packet Tracer lab file. Open it with Cisco Packet Tracer.
+- `small-business-network.bak`: a backup copy of the lab.
+- `topology.png`: a picture of the network topology.
+- `Small Business Network Lab Guide.pdf`: a step by step guide to building the lab from scratch.
+- `README.md`: this overview.
+- `LICENSE`: the MIT license.
